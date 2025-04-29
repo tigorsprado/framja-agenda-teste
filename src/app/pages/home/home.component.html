@@ -1,0 +1,57 @@
+<div class="wrapper-background">
+    <main class="main-content">
+        <div class="layout">
+            <ul class="lista1">
+                <li *ngIf="empresa.layoutSite?.endereco"><a [href]="utilService.tratarLinkUrl(empresa.layoutSite?.endereco?.linkGoogleMaps)" target="_blank"><img src="assets/icon-map.png" alt="icon-map" style="margin-top: 35px"></a></li>
+                <div class="foto">
+                    <li><img src="assets/foto-usuario.jpg" alt="foto-usuario"></li>
+                </div>
+            </ul>
+
+            <div *ngIf="empresa.layoutSite?.instagram" class="instagram-icon">
+                <a [href]="utilService.tratarLinkUrl(empresa.layoutSite?.instagram)" target="_blank">
+                    <img src="assets/icon-instagram.png" alt="icon-instagram">
+                </a>
+            </div>
+
+
+            <div class="container">
+                <img [src]="empresa.logotipo" alt="paula-cabeloss">
+            
+                <p>{{ empresaService.getEndereco() }}</p>
+                <p class="telefone">
+                    <img src="assets/whatsapp-icon.png" alt="icon-whatsapp">
+                    <span>{{ empresa.layoutSite?.whatsapp1 }}</span>
+                </p>
+                
+                <div class="icone-face">
+                    <ul class="lista2">
+                        <li *ngIf="empresa.layoutSite?.facebook">
+                            <img src="assets/icon-facebook.png" alt="icon-facebook">
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="botoes-menu">
+                <nav>
+                    <div class="nav nav-tabs" id="nav-tab" role="tablist">
+                        <button class="nav-link active" id="nav-home-tab" data-bs-toggle="tab" data-bs-target="#nav-home" type="button" role="tab" aria-controls="nav-home" aria-selected="true">Serviços</button>
+                        <button class="nav-link" id="nav-profile-tab" data-bs-toggle="tab" data-bs-target="#nav-profile" type="button" role="tab" aria-controls="nav-profile" aria-selected="false">Detalhes</button>
+                        <button class="nav-link" id="nav-profissionais-tab" data-bs-toggle="tab" data-bs-target="#nav-profissionais" type="button" role="tab" aria-controls="nav-profissionais" aria-selected="false">Profissionais</button>
+                        <button class="nav-link" id="nav-fidelidade-tab" data-bs-toggle="tab" data-bs-target="#nav-fidelidade" type="button" role="tab" aria-controls="nav-fidelidade" aria-selected="false">Fidelidade</button>
+                        <button class="nav-link" id="nav-agendamentos-tab" data-bs-toggle="tab" data-bs-target="#nav-agendamentos" type="button" role="tab" aria-controls="nav-agendamentos" aria-selected="false">Meus Agendamentos</button>
+                    </div>
+                </nav>
+            </div>
+        </div>
+        
+        <div class="tab-content" id="nav-tabContent">
+            <div class="tab-pane fade show active" id="nav-home" role="tabpanel" aria-labelledby="nav-home-tab"><app-servicos></app-servicos></div>
+            <div class="tab-pane fade" id="nav-profile" role="tabpanel" aria-labelledby="nav-profile-tab"><app-detalhes></app-detalhes></div>
+            <div class="tab-pane fade" id="nav-profissionais" role="tabpanel" aria-labelledby="nav-profissionais-tab"><app-profissionais></app-profissionais></div>
+            <div class="tab-pane fade" id="nav-fidelidade" role="tabpanel" aria-labelledby="nav-fidelidade-tab"><app-fidelidade></app-fidelidade></div>
+            <div class="tab-pane fade" id="nav-agendamentos" role="tabpanel" aria-labelledby="nav-agendamentos-tab"><app-meus-agendamentos></app-meus-agendamentos></div>
+        </div>
+    </main>
+    
+</div>

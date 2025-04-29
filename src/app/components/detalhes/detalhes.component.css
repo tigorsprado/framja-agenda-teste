@@ -1,0 +1,159 @@
+#carouselExampleIndicators {
+    width: 90%;
+    max-width: 800px;
+    height: 500px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: auto;
+    overflow: hidden;
+}
+
+.carousel-inner {
+    width: 100%;
+    max-width: 800px;
+}
+
+.carousel-item {
+    width: 100%;
+    max-width: 800px;
+}
+
+.carousel-item img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover; /* Preenche toda a div sem distorcer */
+    border-radius: 50px;
+    max-height: 500px;
+    min-width: 100%;
+}
+
+
+h2 {
+    margin-left: 20px;
+}
+
+.detalhes-conteudo {
+    width: 100%;
+    justify-content: center;
+    max-width: 800px;
+}
+
+.horario {
+    background-color: black;
+    justify-content: center;
+    border-radius: 20px;
+    margin: 20px;
+    height: 200px;
+    padding: 10px;
+}
+
+.hor-func {
+    margin-left: 10px;
+    font-size: 17px;
+}
+
+.letra-cinza {
+    color: gray;
+}
+
+.letra-laranja {
+    color: #FF6200;
+}
+
+.comodidades {
+    height: 350px;
+    background-color: black;
+    justify-content: center;
+    border-radius: 20px;
+    margin: 20px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 35px;
+}
+
+.item-comodidade {
+    display: flex;
+    align-items: center; /* Alinha os itens verticalmente */
+    gap: 15px; /* Espaço entre o círculo e o texto */
+}
+
+.itens-comodidades {
+    font-size: 19px;
+}
+
+.circulo {
+    width: 50px;
+    height: 50px;
+    background-color: #FF6200;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.circulo img {
+    width: 30px;
+    height: auto;
+}
+
+.formaspag {
+    background-color: black;
+    justify-content: center;
+    border-radius: 20px;
+    margin: 20px;
+    padding: 20px;
+    height: 250px;
+    font-size: 18px;
+}
+
+@media (min-width: 960px) {
+
+    #carouselExampleIndicators {
+        height: 600px;
+        justify-content: center;
+    }
+
+    .carousel-item img {
+        height: 500px;
+    }
+
+    .detalhes-conteudo {
+        width: 90%;
+        justify-content: center;
+    }
+
+    .horario {
+        height: 335px;
+    }
+
+    .hor-func {
+        margin-left: 20px;
+        font-size: 30px;
+    }
+
+    .comodidades {
+        height: 550px;
+    }
+
+    .itens-comodidades {
+        font-size: 30px;
+    }
+
+    .circulo {
+        width: 100px;
+        height: 100px;
+    }
+
+    .circulo img {
+        width: 60px;
+        height: auto;
+    }
+
+    .formaspag {
+        height: 400px;
+        font-size: 30px;
+    }
+
+}

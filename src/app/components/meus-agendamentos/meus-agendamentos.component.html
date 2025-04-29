@@ -1,0 +1,35 @@
+<div class="cabacalho">
+   
+</div>
+
+<div class="container">
+    <p>Abril/2025</p>
+    <div class="cards" *ngFor="let agendamento of agendamentos">
+        <h5>{{ agendamento.data | date: 'dd/MM/yyyy' }} - {{ agendamento.horario }} ({{ obterNomeDoDia(agendamento.data!) }}) </h5>
+        <h5>{{ agendamento.nomeServico }} - {{ agendamento.duracao }}</h5>
+        <h5>Profissional: {{ agendamento.nomeProfissional }}</h5>
+        <h5 *ngIf="agendamento.status">Status: 
+                    <div *ngIf="agendamento.status === 'Agendado'" class="div-status"> 
+            
+                        {{ agendamento.status }}
+
+                    </div>
+                    <div *ngIf="agendamento.status === 'Finalizado'" class="div-status2"> 
+            
+                        {{ agendamento.status }}
+
+                    </div>
+        </h5>
+
+        <div class="botoes" *ngIf="agendamento.status === 'Agendado'">
+            <div>
+                <button class="btn-confirmar">
+                <i class="fa fa-check"></i>Confirmar</button>
+            </div>
+            <div>
+              <button class="btn-cancelar">
+                <i class="fa fa-times"></i>Cancelar</button>
+            </div>
+        </div>
+    </div>
+</div>

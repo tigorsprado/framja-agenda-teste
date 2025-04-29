@@ -1,0 +1,48 @@
+<main>
+    <div class="campo-busca">
+        <input [(ngModel)]="termoBusca" (keyup)="filtrarServicos()"  type="text" placeholder="Pesquisar serviços ou categorias">
+    </div>
+    <div class="card" style="width: 18rem;" *ngFor="let servico of servicosFiltro">
+        <div class="card-body linha-superior">
+          <h5 class="card-title">Categoria: {{ servico.categoria }}</h5>
+            <span class="duracao-servico">
+                {{ servico.duracaoServico }}
+            </span>
+        </div>
+
+        <div class="card-body linha-inferior">
+          <p class="nome-valor">{{ servico.nomeServico }}</p>
+          <p class="nome-valor">{{ servico.valorCobrado }}</p>
+        </div>
+          
+        <div class="card-footer">
+            <button type="button" class="botao" (click)="abrirModalAgendar(template, servico, modalAcessarConta)">Agendar</button> 
+        </div>
+        
+    </div>
+</main>
+ 
+<ng-template #template>
+  <div class="modal-header">
+    <h4 class="modal-title pull-left">Agendar Serviço</h4>
+    <button type="button" class="btn-close close pull-right" aria-label="Close" (click)="modalRef?.hide()">
+      <span aria-hidden="true" class="visually-hidden">&times;</span>
+    </button>
+  </div>
+  <div class="modal-body">
+    <app-agendar-servico [servico]="servicoSelecionado"></app-agendar-servico>
+  </div>
+</ng-template>
+
+<ng-template #modalAcessarConta>
+  <div class="modal-header">
+      <h4 class="modal-title">Acessar Conta</h4>
+      <button type="button" class="btn-close" (click)="modalRef?.hide()"></button>
+  </div>
+  <div class="modal-body">
+      Faça login para continuar.
+      <app-acessar-conta></app-acessar-conta>
+  </div>
+</ng-template>
+
+

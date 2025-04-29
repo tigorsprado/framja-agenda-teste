@@ -1,0 +1,26 @@
+<form [formGroup]="loginForm" class="form-login">
+
+    <div class="m-1 mb-2">
+        <label>Celular</label>
+        <input #celular type="text" class="form-control" name="celular" formControlName="celular" required mask="(00) 00000-0000||(00) 0000-0000" placeholder="Digite o seu celular"
+        [class.is-invalid]="validacaoService.invalidaFormControl(loginForm, 'celular')">
+        <span *ngIf="validacaoService.invalidaFormControl(loginForm, 'celular')" class="text-danger">
+            {{ validacaoService.obterErroFormControl(loginForm, 'celular') }}
+        </span>
+    </div>
+
+    <div class="m-1">
+        <label>E-mail</label>
+        <input #email type="text" class="form-control" name="email" formControlName="email" required placeholder="Digite o seu e-mail"
+        [class.is-invalid]="validacaoService.invalidaFormControl(loginForm, 'email')">
+        <span *ngIf="validacaoService.invalidaFormControl(loginForm, 'email')" class="text-danger">
+            {{ validacaoService.obterErroFormControl(loginForm, 'email') }}
+        </span>
+    </div>
+
+    <div class="mt-3 text-center">
+        <button class="btn btn-lg" type="submit" (click)="login()">
+            Entrar
+        </button>
+    </div>
+  </form>

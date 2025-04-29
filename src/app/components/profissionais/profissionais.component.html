@@ -1,0 +1,19 @@
+<section class="conteudo">
+        <div class="cabecalho-pagina">
+            <h2><small>Profissionais</small></h2>
+            <input [(ngModel)]="termoBusca" (keyup)="filtrarServicos()" type="text" name="pesquisar" placeholder="Pesquise por nome ou cargo" class="form-control">
+        </div>
+        <div class="cards" *ngFor="let profissional of profissionaisFiltro">
+            <div class="foto">
+                <img [src]="profissional.foto ? profissional.foto : 'assets/imagem-padrao.png'" alt="foto-profissional">
+            </div>
+            <h5>
+                <strong>{{ profissional.nome }}</strong>
+                <small>{{ profissional.cargo }}</small>
+                <small>{{ profissional.telefone }}</small>
+            </h5>
+            <div class="avaliacao">
+                
+            </div>
+        </div>
+</section>

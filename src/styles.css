@@ -1,1 +1,16 @@
 /* You can add global styles to this file, and also import other style files */
+html, body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #181818 !important;
+    color: white !important;
+    /* margin-bottom: 30px !important;
+    overflow-y: hidden;
+    overflow-x: hidden; */
+}

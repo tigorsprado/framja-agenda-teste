@@ -1,0 +1,746 @@
+[
+	{
+		"id": "-O6WHd5zgQSQE1gE7Aay",
+		"aniversario": "23/12/1992",
+		"ativo": true,
+		"cargo": "Cabeleireiro",
+		"dadosBancarios": {
+			"tipoChavePix": "",
+			"tipoConta": "",
+			"tipoTransacao": ""
+		},
+		"email": "brunamirelli3@gmail.com",
+		"empresa": "-O6WAMTWE_neUoU3UISL",
+		"exportado": true,
+		"foto": "https://f.i.uol.com.br/fotografia/2024/11/02/17305889306726b1028bec3_1730588930_3x2_md.jpg",
+		
+		"horarioTrabalho": [
+			{
+				"atende": true,
+				"diaDaSemana": 0,
+				"horaFim": "13:00",
+				"horaInicio": "08:30"
+			},
+			{
+				"atende": false,
+				"diaDaSemana": 1,
+				"horaFim": "23:59",
+				"horaInicio": "00:00"
+			},
+			{
+				"atende": true,
+				"diaDaSemana": 2,
+				"horaFim": "19:00",
+				"horaInicio": "09:00"
+			},
+			{
+				"atende": true,
+				"diaDaSemana": 3,
+				"horaFim": "19:00",
+				"horaInicio": "09:00"
+			},
+			{
+				"atende": true,
+				"diaDaSemana": 4,
+				"horaFim": "19:00",
+				"horaInicio": "09:00"
+			},
+			{
+				"atende": true,
+				"diaDaSemana": 5,
+				"horaFim": "19:00",
+				"horaInicio": "08:00"
+			},
+			{
+				"atende": true,
+				"diaDaSemana": 6,
+				"horaFim": "19:00",
+				"horaInicio": "08:00"
+			}
+		],
+		"nome": "bruna mireli ",
+		"ordemNaAgenda": 1,
+		"possuiAgenda": true,
+		"senha": "729214",
+		"servicos": [
+			{
+				"comissao": 50,
+				"duracao": 40,
+				"idServico": "-O6WCtSJJcZZ-4XN2M2b",
+				"valorCobrado": 120
+			},
+			{
+				"comissao": 50,
+				"duracao": 40,
+				"idServico": "-O6WCWl_138hvyWO8q-G",
+				"valorCobrado": 100
+			},
+			{
+				"comissao": 50,
+				"duracao": 180,
+				"idServico": "-O6WFm6iX5BV1D4Oo20E",
+				"valorCobrado": 380
+			},
+			{
+				"comissao": 50,
+				"duracao": 40,
+				"idServico": "-O6WDBxw5BRV_TeZRTbu",
+				"valorCobrado": 200
+			},
+			{
+				"comissao": 50,
+				"duracao": 40,
+				"idServico": "-O6WD5WQ-6WtgACJZRfn",
+				"valorCobrado": 160
+			},
+			{
+				"comissao": 50,
+				"duracao": 40,
+				"idServico": "-O6WCDWMZcR9tIXTzaEH",
+				"valorCobrado": 160
+			},
+			{
+				"comissao": 50,
+				"duracao": 40,
+				"idServico": "-O6WCN0e56qIiL1rFxiU",
+				"valorCobrado": 200
+			},
+			{
+				"comissao": 50,
+				"duracao": 40,
+				"idServico": "-O6WEbYIk-TTiLqbT3mS",
+				"valorCobrado": 90
+			},
+			{
+				"comissao": 50,
+				"duracao": 40,
+				"idServico": "-O6WBbYER3TsToeY_f_K",
+				"valorCobrado": 45
+			},
+			{
+				"comissao": 50,
+				"duracao": 40,
+				"idServico": "-O6WEoeuNPoXQXbIjtWl",
+				"valorCobrado": 90
+			},
+			{
+				"comissao": 50,
+				"duracao": 40,
+				"idServico": "-O6WC4wUjact0CmAfEr2",
+				"valorCobrado": 60
+			},
+			{
+				"comissao": 50,
+				"duracao": 40,
+				"idServico": "-O6WGws9l31xIcl2HDuG",
+				"valorCobrado": 80
+			},
+			{
+				"comissao": 50,
+				"duracao": 40,
+				"idServico": "-O6WBn0PIIzGQHYB1-CY",
+				"valorCobrado": 60
+			},
+			{
+				"comissao": 50,
+				"duracao": 40,
+				"idServico": "-O6WH9XNm12BzX4rBSkv",
+				"valorCobrado": 100
+			},
+			{
+				"comissao": 50,
+				"duracao": 240,
+				"idServico": "-O6WFf2r-PwgA7NK3nam",
+				"valorCobrado": 480
+			},
+			{
+				"comissao": 50,
+				"duracao": 180,
+				"idServico": "-O6WFWoha5b23i6ZMDUv",
+				"valorCobrado": 420
+			},
+			{
+				"comissao": 50,
+				"duracao": 40,
+				"idServico": "-O7A6z9vXYmsEJmWw35z",
+				"valorCobrado": 120
+			},
+			{
+				"comissao": 50,
+				"duracao": 40,
+				"idServico": "-O6WEVcFnmdIYazFbHHe",
+				"valorCobrado": 500
+			},
+			{
+				"comissao": 50,
+				"duracao": 40,
+				"idServico": "-O6WELsBp8iVJV_KYoZG",
+				"valorCobrado": 650
+			},
+			{
+				"comissao": 0,
+				"duracao": 60,
+				"idServico": "-O6WEwSzWMvYUYePE2BF",
+				"valorCobrado": 150
+			},
+			{
+				"comissao": 50,
+				"duracao": 40,
+				"idServico": "-O6WDpJAlsg9hJWTTGbI",
+				"valorCobrado": 250
+			},
+			{
+				"comissao": 50,
+				"duracao": 40,
+				"idServico": "-O6WE7iVVbE1Lbb3nUjB",
+				"valorCobrado": 350
+			},
+			{
+				"comissao": 50,
+				"duracao": 40,
+				"idServico": "-O6WDeozPNBYUocEJbFR",
+				"valorCobrado": 180
+			},
+			{
+				"comissao": 50,
+				"duracao": 40,
+				"idServico": "-O6WCk7fTWq5CZGAFbJy",
+				"valorCobrado": 130
+			},
+			{
+				"comissao": 50,
+				"duracao": 40,
+				"idServico": "-O6WDREXc3MTOYn3JZ4o",
+				"valorCobrado": 220
+			},
+			{
+				"comissao": 50,
+				"duracao": 40,
+				"idServico": "-O6WDKJutFbYRxkqrbEc",
+				"valorCobrado": 170
+			},
+			{
+				"comissao": 50,
+				"duracao": 40,
+				"idServico": "-O6WGn1zxjYYVGyhE9gS",
+				"valorCobrado": 35
+			},
+			{
+				"comissao": 50,
+				"duracao": 40,
+				"idServico": "-O6WGUIbUOF2x5ztQVY3",
+				"valorCobrado": 80
+			},
+			{
+				"comissao": 50,
+				"duracao": 40,
+				"idServico": "-O6WGhwcq4x_aDDrL7ju",
+				"valorCobrado": 80
+			},
+			{
+				"comissao": 50,
+				"duracao": 90,
+				"idServico": "-O6WF7fNgUV5sjQaMXZl",
+				"valorCobrado": 200
+			}
+		],
+		"telefone": "(11) 98815-3604",
+		"tipoUsuario": 2
+	},
+	{
+		"id": "-O6WlwmihA_LVDu-vaks",
+		"aniversario": "151073",
+		"ativo": true,
+		"cargo": "Manicure",
+		"dadosBancarios": {
+			"tipoChavePix": "",
+			"tipoConta": "",
+			"tipoTransacao": ""
+		},
+		"email": "geanejulieta.21@gmail.com",
+		"empresa": "-O6WAMTWE_neUoU3UISL",
+		"exportado": true,
+		"foto": "https://www.cnnbrasil.com.br/wp-content/uploads/sites/12/2025/03/fernanda-torres-oscar.jpg",
+		"horarioTrabalho": [
+			{
+				"atende": false,
+				"diaDaSemana": 0,
+				"horaFim": "23:59",
+				"horaInicio": "00:00"
+			},
+			{
+				"atende": false,
+				"diaDaSemana": 1,
+				"horaFim": "23:59",
+				"horaInicio": "00:00"
+			},
+			{
+				"atende": true,
+				"diaDaSemana": 2,
+				"horaFim": "19:00",
+				"horaInicio": "08:00"
+			},
+			{
+				"atende": true,
+				"diaDaSemana": 3,
+				"horaFim": "19:00",
+				"horaInicio": "09:00"
+			},
+			{
+				"atende": true,
+				"diaDaSemana": 4,
+				"horaFim": "19:00",
+				"horaInicio": "09:00"
+			},
+			{
+				"atende": true,
+				"diaDaSemana": 5,
+				"horaFim": "19:00",
+				"horaInicio": "08:00"
+			},
+			{
+				"atende": true,
+				"diaDaSemana": 6,
+				"horaFim": "19:00",
+				"horaInicio": "08:00"
+			}
+		],
+		"nome": "geane maciel ",
+		"ordemNaAgenda": 3,
+		"possuiAgenda": true,
+		"senha": "765364",
+		"servicos": [
+			{
+				"comissao": 60,
+				"duracao": 30,
+				"idServico": "-O7jKCBlbNdfV7KBmMBR",
+				"nomeServico": "esmaltacao pe + mao ",
+				"temServico": true,
+				"valorCobrado": 30
+			},
+			{
+				"comissao": 60,
+				"duracao": 15,
+				"idServico": "-O7jK4nA7Z1_TyHJZ6O2",
+				"nomeServico": "esmaltacão pe ou mao ",
+				"temServico": true,
+				"valorCobrado": 15
+			},
+			{
+				"comissao": 60,
+				"duracao": 40,
+				"idServico": "-O6WG99zfC2xx3ffisoO",
+				"nomeServico": "mão ",
+				"temServico": true,
+				"valorCobrado": 30
+			},
+			{
+				"comissao": 60,
+				"duracao": 30,
+				"idServico": "-O7sgyARBqKR_Ds0IW1O",
+				"nomeServico": "mao com francesinha",
+				"temServico": true,
+				"valorCobrado": 35
+			},
+			{
+				"comissao": 60,
+				"duracao": 40,
+				"idServico": "-O6WG41wYrGKJluXdKXX",
+				"nomeServico": "pé",
+				"temServico": true,
+				"valorCobrado": 35
+			},
+			{
+				"comissao": 60,
+				"duracao": 80,
+				"idServico": "-O6WFzlyepwDFBPd1K63",
+				"nomeServico": "pé + mão ",
+				"temServico": true,
+				"valorCobrado": 55
+			},
+			{
+				"comissao": 60,
+				"duracao": 30,
+				"idServico": "-O7sgtZZ-mJNyXKhEFoK",
+				"nomeServico": "pe com francesinha ",
+				"temServico": true,
+				"valorCobrado": 40
+			},
+			{
+				"comissao": 60,
+				"duracao": 60,
+				"idServico": "-O7sgfusQ78OlsCHoSpO",
+				"nomeServico": "pe e mao com francesinha",
+				"temServico": true,
+				"valorCobrado": 0.65
+			},
+			{
+				"comissao": 60,
+				"duracao": 80,
+				"idServico": "-O6Wmeq3eaglElb8pnm4",
+				"nomeServico": "spa dos pes ja incluso pé e mão ",
+				"temServico": true,
+				"valorCobrado": 100
+			}
+		],
+		"telefone": "(11) 95389-8726",
+		"tipoUsuario": 2
+	},
+	{
+		"id": "-OHsG6IWyH_LGUajMDxC",
+		"ativo": true,
+		"cargo": "Cabeleireiro",
+		"dadosBancarios": {
+			"tipoChavePix": "",
+			"tipoConta": "",
+			"tipoTransacao": ""
+		},
+		"email": "sandrajuru85@gmail.com",
+		"empresa": "-O6WAMTWE_neUoU3UISL",
+		"exportado": true,
+		"foto": "https://br.web.img3.acsta.net/c_310_420/pictures/20/10/14/18/13/0914891.jpg",
+		"horarioTrabalho": [
+			{
+				"atende": false,
+				"diaDaSemana": 0,
+				"horaFim": "00:00",
+				"horaInicio": "00:00"
+			},
+			{
+				"atende": false,
+				"diaDaSemana": 1,
+				"horaFim": "00:00",
+				"horaInicio": "00:00"
+			},
+			{
+				"atende": true,
+				"diaDaSemana": 2,
+				"horaFim": "18:00",
+				"horaInicio": "09:00"
+			},
+			{
+				"atende": true,
+				"diaDaSemana": 3,
+				"horaFim": "18:00",
+				"horaInicio": "09:00"
+			},
+			{
+				"atende": true,
+				"diaDaSemana": 4,
+				"horaFim": "18:00",
+				"horaInicio": "09:00"
+			},
+			{
+				"atende": true,
+				"diaDaSemana": 5,
+				"horaFim": "19:00",
+				"horaInicio": "09:00"
+			},
+			{
+				"atende": true,
+				"diaDaSemana": 6,
+				"horaFim": "19:00",
+				"horaInicio": "09:00"
+			}
+		],
+		"nome": "Sandra",
+		"ordemNaAgenda": 2,
+		"possuiAgenda": true,
+		"senha": "840019",
+		"servicos": [
+			{
+				"comissao": 0,
+				"duracao": 50,
+				"idServico": "-O6WCtSJJcZZ-4XN2M2b",
+				"valorCobrado": 120
+			},
+			{
+				"comissao": 0,
+				"duracao": 50,
+				"idServico": "-O6WCWl_138hvyWO8q-G",
+				"valorCobrado": 100
+			},
+			{
+				"comissao": 0,
+				"duracao": 180,
+				"idServico": "-O6WFm6iX5BV1D4Oo20E",
+				"valorCobrado": 380
+			},
+			{
+				"comissao": 0,
+				"duracao": 50,
+				"idServico": "-O6WDBxw5BRV_TeZRTbu",
+				"valorCobrado": 200
+			},
+			{
+				"comissao": 0,
+				"duracao": 50,
+				"idServico": "-O6WD5WQ-6WtgACJZRfn",
+				"valorCobrado": 160
+			},
+			{
+				"comissao": 0,
+				"duracao": 50,
+				"idServico": "-O6WCDWMZcR9tIXTzaEH",
+				"valorCobrado": 160
+			},
+			{
+				"comissao": 0,
+				"duracao": 50,
+				"idServico": "-O6WCN0e56qIiL1rFxiU",
+				"valorCobrado": 380
+			},
+			{
+				"comissao": 0,
+				"duracao": 50,
+				"idServico": "-O6WEbYIk-TTiLqbT3mS",
+				"valorCobrado": 90
+			},
+			{
+				"comissao": 0,
+				"duracao": 40,
+				"idServico": "-O6WBbYER3TsToeY_f_K",
+				"valorCobrado": 45
+			},
+			{
+				"comissao": 0,
+				"duracao": 45,
+				"idServico": "-O6WEoeuNPoXQXbIjtWl",
+				"valorCobrado": 90
+			},
+			{
+				"comissao": 0,
+				"duracao": 45,
+				"idServico": "-O6WC4wUjact0CmAfEr2",
+				"valorCobrado": 60
+			},
+			{
+				"comissao": 0,
+				"duracao": 50,
+				"idServico": "-O6WGws9l31xIcl2HDuG",
+				"valorCobrado": 80
+			},
+			{
+				"comissao": 0,
+				"duracao": 50,
+				"idServico": "-O6WBn0PIIzGQHYB1-CY",
+				"valorCobrado": 60
+			},
+			{
+				"comissao": 0,
+				"duracao": 50,
+				"idServico": "-O6WH9XNm12BzX4rBSkv",
+				"valorCobrado": 100
+			},
+			{
+				"comissao": 0,
+				"duracao": 240,
+				"idServico": "-O6WFf2r-PwgA7NK3nam",
+				"valorCobrado": 480
+			},
+			{
+				"comissao": 0,
+				"duracao": 180,
+				"idServico": "-O6WFWoha5b23i6ZMDUv",
+				"valorCobrado": 420
+			},
+			{
+				"comissao": 0,
+				"duracao": 40,
+				"idServico": "-O7A6z9vXYmsEJmWw35z",
+				"valorCobrado": 120
+			},
+			{
+				"comissao": 0,
+				"duracao": 45,
+				"idServico": "-O6WEVcFnmdIYazFbHHe",
+				"valorCobrado": 500
+			},
+			{
+				"comissao": 0,
+				"duracao": 45,
+				"idServico": "-O6WELsBp8iVJV_KYoZG",
+				"valorCobrado": 650
+			},
+			{
+				"comissao": 0,
+				"duracao": 60,
+				"idServico": "-O6WEwSzWMvYUYePE2BF",
+				"valorCobrado": 150
+			},
+			{
+				"comissao": 0,
+				"duracao": 50,
+				"idServico": "-O6WDpJAlsg9hJWTTGbI",
+				"valorCobrado": 250
+			},
+			{
+				"comissao": 0,
+				"duracao": 50,
+				"idServico": "-O6WE7iVVbE1Lbb3nUjB",
+				"valorCobrado": 350
+			},
+			{
+				"comissao": 0,
+				"duracao": 50,
+				"idServico": "-O6WE-OPQBvZLUtR8ojb",
+				"valorCobrado": 280
+			},
+			{
+				"comissao": 0,
+				"duracao": 50,
+				"idServico": "-O6WDeozPNBYUocEJbFR",
+				"valorCobrado": 180
+			},
+			{
+				"comissao": 0,
+				"duracao": 50,
+				"idServico": "-O6WCk7fTWq5CZGAFbJy",
+				"valorCobrado": 130
+			},
+			{
+				"comissao": 0,
+				"duracao": 50,
+				"idServico": "-O6WDREXc3MTOYn3JZ4o",
+				"valorCobrado": 220
+			},
+			{
+				"comissao": 0,
+				"duracao": 50,
+				"idServico": "-O6WDKJutFbYRxkqrbEc",
+				"valorCobrado": 170
+			}
+		],
+		"telefone": "11958675095",
+		"tipoUsuario": "2"
+	},
+	{
+		"id": "-OLj6j_iCnXf6lg1cuiV",
+		"ativo": true,
+		"cargo": "Pedicure",
+		"dadosBancarios": {
+			"tipoChavePix": "",
+			"tipoConta": "",
+			"tipoTransacao": ""
+		},
+		"email": "evanisantos758@icloud.com",
+		"empresa": "-O6WAMTWE_neUoU3UISL",
+		"exportado": true,
+		"foto": "",
+		"horarioTrabalho": [
+			{
+				"atende": false,
+				"diaDaSemana": 0,
+				"horaFim": "23:59",
+				"horaInicio": "00:00"
+			},
+			{
+				"atende": false,
+				"diaDaSemana": 1,
+				"horaFim": "23:59",
+				"horaInicio": "00:00"
+			},
+			{
+				"atende": false,
+				"diaDaSemana": 2,
+				"horaFim": "23:59",
+				"horaInicio": "00:00"
+			},
+			{
+				"atende": false,
+				"diaDaSemana": 3,
+				"horaFim": "23:59",
+				"horaInicio": "00:00"
+			},
+			{
+				"atende": false,
+				"diaDaSemana": 4,
+				"horaFim": "23:59",
+				"horaInicio": "00:00"
+			},
+			{
+				"atende": false,
+				"diaDaSemana": 5,
+				"horaFim": "23:59",
+				"horaInicio": "00:00"
+			},
+			{
+				"atende": false,
+				"diaDaSemana": 6,
+				"horaFim": "23:59",
+				"horaInicio": "00:00"
+			}
+		],
+		"nome": "vania ",
+		"ordemNaAgenda": 4,
+		"possuiAgenda": true,
+		"senha": "905061",
+		"servicos": [
+			{
+				"comissao": 0,
+				"duracao": 30,
+				"idServico": "-O7jKCBlbNdfV7KBmMBR",
+				"nomeServico": "esmaltacao pe + mao ",
+				"temServico": true,
+				"valorCobrado": 30
+			},
+			{
+				"comissao": 0,
+				"duracao": 15,
+				"idServico": "-O7jK4nA7Z1_TyHJZ6O2",
+				"nomeServico": "esmaltacão pe ou mao ",
+				"temServico": true,
+				"valorCobrado": 15
+			},
+			{
+				"comissao": 0,
+				"duracao": 30,
+				"idServico": "-O6WG99zfC2xx3ffisoO",
+				"nomeServico": "mão ",
+				"temServico": true,
+				"valorCobrado": 30
+			},
+			{
+				"comissao": 0,
+				"duracao": 30,
+				"idServico": "-O7sgyARBqKR_Ds0IW1O",
+				"nomeServico": "mao com francesinha",
+				"temServico": true,
+				"valorCobrado": 35
+			},
+			{
+				"comissao": 0,
+				"duracao": 30,
+				"idServico": "-O6WG41wYrGKJluXdKXX",
+				"nomeServico": "pé",
+				"temServico": true,
+				"valorCobrado": 35
+			},
+			{
+				"comissao": 0,
+				"duracao": 60,
+				"idServico": "-O6WFzlyepwDFBPd1K63",
+				"nomeServico": "pé + mão ",
+				"temServico": true,
+				"valorCobrado": 55
+			},
+			{
+				"comissao": 0,
+				"duracao": 30,
+				"idServico": "-O7sgtZZ-mJNyXKhEFoK",
+				"nomeServico": "pe com francesinha ",
+				"temServico": true,
+				"valorCobrado": 40
+			},
+			{
+				"comissao": 0,
+				"duracao": 60,
+				"idServico": "-O7sgfusQ78OlsCHoSpO",
+				"nomeServico": "pe e mao com francesinha",
+				"temServico": true,
+				"valorCobrado": 0.65
+			}
+		],
+		"tipoUsuario": 2
+	}
+]

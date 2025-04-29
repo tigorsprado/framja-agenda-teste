@@ -1,0 +1,66 @@
+<form [formGroup]="form">
+
+    <div class="cabecalho">
+        <img id="img-salao"  src="assets/paula-cabeloss.jpg" alt="logo-salao">
+        <img id="img-usuario"  src="assets/foto-usuario.jpg" alt="foto-usuario">
+    </div>
+
+
+    <div class="agendar-body">
+        
+        <!-- <pre style="font-size: 12px">{{ diasDaSemana | json }}</pre> -->
+        <div class="container-card">
+            <div class="card-agendamento">
+                <h6>Categoria: {{ servico.categoria }}</h6>
+                <h6>{{ servico.nomeServico }}</h6>
+                
+                <div class="linha-info">
+                    <h6>{{ servico.duracaoServico }}min</h6>
+                    <p>R${{ servico.valorCobrado }}</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="data">
+            <p>Escolha a data de atendimento</p>
+            <div class="calendario">
+                <div class="data-card" *ngFor="let dia of diasDaSemana"
+                [class.selecionado]="dataSelecionada.toDateString() === dia.toDateString()"
+                (click)="selecionarData(dia)">
+
+                    <div class="conteudo-calendario">{{ dia.getDay() | nomeDia }}</div>
+                    <div class="conteudo-calendario">{{ dia | date: 'dd/MM/yy' }}</div>
+
+                </div>
+            </div>
+        </div>
+        
+        <div class="profissional">
+            <p class="titulo-profissional">Selecione o profissional</p>
+
+            <div class="selecionar-profissional">
+                <div class="profissional-card" *ngFor="let profissional of profissionais">
+                    <img [src]="profissional.foto ? profissional.foto : 'assets/imagem-padrao.png'" alt="foto-profissional">
+                    <p class="nome-profissional">{{ profissional.nome | capitalize }}</p>
+                </div>
+            </div>
+        </div>
+
+
+        <div class="horario">
+            <p>Escolha um horário</p>
+
+
+            <div class="select-wrapper">
+                <select name="horario" id="horario" class="form-control" formControlName="horario" placeholder="Selecione"
+                [class.is-invalid]="validacaoFormularioService.invalidaFormControl(form, 'horario')">
+                <option *ngFor="let horario of horas">{{ horario }}</option>
+                </select>
+            </div>
+        </div>
+
+        <div class="botao-container">
+            <button type="submit" (click)="onSubmit()">Confirmar agendamento</button>
+        </div>
+    </div>
+</form>

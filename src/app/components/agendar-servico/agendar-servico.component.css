@@ -1,0 +1,253 @@
+.cabecalho {
+  display: flex;
+  width: 100%;
+  justify-content: space-between;
+  background-image: url('/assets/fundo-black.jpeg');
+  padding: 10px;
+}
+
+#img-salao {
+  width: 120px; 
+  height: auto;
+  border-radius: 50%;
+  padding: 10px;
+  margin-top: 20px;
+}
+
+#img-usuario {
+  width: 50px; /* Ajuste o tamanho conforme necessário */
+  height: 50px; /* Mantém a proporção */
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.agendar-body {
+  padding: 0;
+  background-color: #181818;
+  color: white;
+  align-items: center;
+
+}
+
+.container-card {
+  padding: 10px;
+}
+
+.card-agendamento {
+  width: 90%;
+  max-width: 300px;
+  margin: 20px auto;
+  background-color: black;
+  border-radius: 20px;
+  margin-top: 20px;
+  margin-bottom: 20px;
+  padding: 10px;
+  height: 105px;
+  color: white;
+  justify-content: center;
+  width: 400px;
+}
+
+.linha-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.card-agendamento p {
+  justify-content: right;
+}
+
+.data {
+  margin-bottom: 20px;
+  background-color: #181818;
+}
+
+.data p {
+  padding: 10px;
+  margin-bottom: 0;
+  font-weight: bold;
+}
+
+.horario {
+  margin-bottom: 20px;
+  padding: 10px;
+}
+
+.calendario {
+    display: flex;
+    flex-wrap: wrap;
+    padding: 10px 0;
+    white-space: nowrap;
+    overflow-x: auto;
+    flex-wrap: nowrap;
+    width: 100%;
+    text-align: center;
+    background-color: #181818;
+  }
+  
+  .data-card {
+    border-right: 1px solid black;
+    border-left: 1px solid black;
+    padding: 8px;
+    width: 130px; /* largura fixa para todos */
+    min-width: 130px;
+    text-align: center;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    background-color: #FF6200;
+    color: black;
+    height: 100px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    flex-shrink: 0; /* evita encolher no scroll horizontal */
+  }
+  
+  .data-card.selecionado {
+    background-color: black;
+    color: #FF6200;
+    font-weight: bold;
+    align-items: center;
+  }
+
+  .conteudo-calendario {
+    align-items: center;
+    margin: 10px;
+  }
+
+.profissional {
+  margin-bottom: 20px;
+  text-align: center;
+  padding: 10px;
+}
+
+.titulo-profissional {
+  font-size: 16px;
+  font-weight: bold;
+  margin-bottom: 30px;
+  text-align: left;
+}
+  
+.selecionar-profissional {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.profissional-card img {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 5px;
+}
+
+.nome-profissional {
+  font-size: 14px;
+  margin-top: 0;
+}
+
+.horario {
+  margin-bottom: 20px;
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.horario p {
+  font-weight: bold;
+  margin-bottom: 10px;
+  text-align: left;
+}
+
+.horario select {
+  background-color: black;
+  border-radius: 20px;
+  padding: 10px;
+  color: white;
+  border: 2px solid #FF6200;
+  width: 100%;
+  max-width: 300px;
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  font-size: 16px;
+  text-align: center;
+  overflow: hidden;
+}
+
+.select-wrapper {
+  max-width: 300px;
+  width: 100%;
+  overflow: hidden;
+  border-radius: 20px;
+}
+
+.select-wrapper option {
+  max-width: 300px;
+  width: 100%;
+}
+
+select.is-invalid {
+  background-image: none !important;
+  border: 2px solid #FF6200 !important;
+}
+
+.botao-container {
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+  padding: 10px;
+}
+
+button {
+  align-items: center;
+  background-color: #FF6200;
+  width: 200px;
+  height: 40px;
+  border-radius: 20px;
+  margin-bottom: 20px;
+}
+
+@media(min-width: 960px) {
+
+  #img-salao {
+    width: 180px;
+    margin-top: 40px;
+  }
+
+  .card-agendamento {
+    width: 400px;
+    max-width: 600px;
+  }
+
+  .calendario {
+    white-space: nowrap;
+  }
+
+  .calendario::-webkit-scrollbar-track {
+    background: #181818 !important; /* Fundo da barra */
+    border-radius: 10px;
+  }
+
+  .calendario::-webkit-scrollbar-thumb {
+    background-color: #FF6200; /* Cor da "alça" de rolagem */
+    border-radius: 10px;
+    border: 2px solid #333; /* Espaço ao redor da alça */
+  }
+
+  .horario select  {
+
+    background-color: black;
+    border-radius: 20px;
+    padding: 10px;
+    color: white;
+    border: 2px solid #FF6200;
+    width: 100%;
+    max-width: 400px;
+
+  }
+}

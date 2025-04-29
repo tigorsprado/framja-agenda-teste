@@ -1,0 +1,74 @@
+[
+    {
+        "id": "1",
+        "data": "2025-04-14",
+        "horario": "09:00",
+        "nomeProfissional": "Bruna Mireli",
+        "nomeServico": "Coloração",
+        "status": "Finalizado",
+        "duracao": "40"
+    },
+    {
+        "id": "2",
+        "data": "2025-04-11",
+        "horario": "11:00",
+        "nomeProfissional": "Geane Maciel",
+        "nomeServico": "Confecção de Fita Adesiva",
+        "status": "Agendado",
+        "duracao": "210"
+    },
+    {
+        "id": "3",
+        "data": "2025-04-15",
+        "horario": "13:00",
+        "nomeProfissional": "Sandra",
+        "nomeServico": "Corte",
+        "status": "Agendado",
+        "duracao": "30"
+    },
+    {
+        "id": "4",
+        "data": "2025-04-16",
+        "horario": "14:00",
+        "nomeProfissional": "Bruna Mireli",
+        "nomeServico": "Escova com Mega",
+        "status": "Agendado",
+        "duracao": "60"
+    },
+    {
+        "id": "5",
+        "data": "2025-04-17",
+        "horario": "16:00",
+        "nomeProfissional": "Geane Maciel",
+        "nomeServico": "Hidratação",
+        "status": "Agendado",
+        "duracao": "30"
+    },
+    {
+        "id": "6",
+        "data": "2025-04-18",
+        "horario": "18:00",
+        "nomeProfissional": "Sandra",
+        "nomeServico": "Progressiva",
+        "status": "Agendado",
+        "duracao": "120"
+    },
+    {
+        "id": "7",
+        "data": "2025-04-18",
+        "horario": "19:00",
+        "nomeProfissional": "Bruna Mireli",
+        "nomeServico": "Tonalização",
+        "status": "Agendado",
+        "duracao": "30"
+    },
+    {
+        "id": "8",
+        "data": "2025-04-19",
+        "horario": "14:00",
+        "nomeProfissional": "Geane Maciel",
+        "nomeServico": "Design de Sobrancelhas",
+        "status": "Agendado",
+        "duracao": "30"
+    }
+]

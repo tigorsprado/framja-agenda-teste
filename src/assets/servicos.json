@@ -1,0 +1,143 @@
+[
+    {
+        "id": "1",
+        "categoria": "Barbearia",
+        "nomeServico": "Corte",
+        "duracaoServico": "90",
+        "valorCobrado": "50"
+    },
+    {
+        "id": "2",
+        "categoria": "Barbearia",
+        "nomeServico": "Barba",
+        "duracaoServico": "30",
+        "valorCobrado": "30"
+    },
+    {
+        "id": "3",
+        "categoria": "Cabelo",
+        "nomeServico": "Botóx",
+        "duracaoServico": "200",
+        "valorCobrado": "200"
+    },
+    {
+        "id": "4",
+        "categoria": "Cabelo",
+        "nomeServico": "Botóx Especial",
+        "duracaoServico": "30",
+        "valorCobrado": "250"
+    },
+    {
+        "id": "5",
+        "categoria": "Cabelo",
+        "nomeServico": "Coloração",
+        "duracaoServico": "40",
+        "valorCobrado": "200"
+    },
+    {
+        "id": "6",
+        "categoria": "Cabelo",
+        "nomeServico": "Confecção de Fita Adesiva",
+        "duracaoServico": "210",
+        "valorCobrado": "3"
+    },
+    {
+        "id": "7",
+        "categoria": "Cabelo",
+        "nomeServico": "Corte",
+        "duracaoServico": "30",
+        "valorCobrado": "30"
+    },
+    {
+        "id": "8",
+        "categoria": "Cabelo",
+        "nomeServico": "Escova com Mega",
+        "duracaoServico": "60",
+        "valorCobrado": "100"
+    },
+    {
+        "id": "9",
+        "categoria": "Cabelo",
+        "nomeServico": "Escova sem Mega",
+        "duracaoServico": "60",
+        "valorCobrado": "50"
+    },
+    {
+        "id": "10",
+        "categoria": "Cabelo",
+        "nomeServico": "Hidratação",
+        "duracaoServico": "30",
+        "valorCobrado": "280"
+    },
+    {
+        "id": "11",
+        "categoria": "Cabelo",
+        "nomeServico": "Matização",
+        "duracaoServico": "60",
+        "valorCobrado": "80"
+    },
+    {
+        "id": "12",
+        "categoria": "Cabelo",
+        "nomeServico": "Progressiva",
+        "duracaoServico": "120",
+        "valorCobrado": "250"
+    },
+    {
+        "id": "13",
+        "categoria": "Cabelo",
+        "nomeServico": "Tonalização",
+        "duracaoServico": "30",
+        "valorCobrado": "200"
+    },
+    {
+        "id": "14",
+        "categoria": "Cílios e Sobrancelhas",
+        "nomeServico": "Alongamento de Cílios",
+        "duracaoServico": "90",
+        "valorCobrado": "200"
+    },
+    {
+        "id": "15",
+        "categoria": "Cílios e Sobrancelhas",
+        "nomeServico": "Design De Sobrancelha",
+        "duracaoServico": "30",
+        "valorCobrado": "40"
+    },
+    {
+        "id": "16",
+        "categoria": "Cílios e Sobrancelhas",
+        "nomeServico": "Manutenção de Cílios",
+        "duracaoServico": "60",
+        "valorCobrado": "150"
+    },
+    {
+        "id": "17",
+        "categoria": "Cílios e Sobrancelhas",
+        "nomeServico": "Sobrancelha",
+        "duracaoServico": "30",
+        "valorCobrado": "20"
+    },
+    {
+        "id": "18",
+        "categoria": "Manicure e Pedicure",
+        "nomeServico": "Manicure",
+        "duracaoServico": "60",
+        "valorCobrado": "33"
+    },
+    {
+        "id": "19",
+        "categoria": "Manicure e Pedicure",
+        "nomeServico": "Pedicure",
+        "duracaoServico": "60",
+        "valorCobrado": "37"
+    },
+    {
+        "id": "20",
+        "categoria": "Bem-Estar Corporal",
+        "nomeServico": "Pacote - Cuidados Capilares",
+        "duracaoServico": "60",
+        "valorCobrado": "53,75"
+    }
+
+]

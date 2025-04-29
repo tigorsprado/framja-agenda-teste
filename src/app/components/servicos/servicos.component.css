@@ -1,0 +1,146 @@
+main {
+    display: flex;
+    flex-direction: column;
+    width: 100vw;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.campo-busca {
+    margin-bottom: 20px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    z-index: 10;
+    position: relative;
+    
+}
+
+.campo-busca input {
+    width: 75vw;
+    height: 50px;
+    border-radius: 20px;
+    max-width: 80vw;
+    z-index: 10;
+    position: relative;
+}
+
+.card {
+    background-color: black;
+    color: white;
+    margin: 10px;
+    width: 95vw !important; /* Define uma largura maior */
+    max-width: 600px; /* Define um limite para evitar que fique muito grande */
+    border-radius: 30px; /* Bordas arredondadas para um design mais moderno */
+    height: 200px;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 15px;
+    /* margin-bottom: 10px; */
+}
+
+.card-title {
+    font-size: 15px;
+}
+
+.linha-inferior {
+    text-align: left;
+    flex-grow: 1;
+}
+
+.linha-superior {
+    display: flex;
+    justify-content: space-between; /* Separa os elementos */
+    align-items: center; /* Garante alinhamento vertical */
+    width: 100%; /* Ocupa toda a largura do card */
+}
+
+.duracao-servico {
+    font-size: 15px;
+}
+
+.nome-valor {
+    
+    top: 10px; /* Ajuste conforme necessário */
+    right: 15px; /* Ajuste conforme necessário */
+    font-size: 15px;
+    font-weight: bold;
+    color: white; /* Cor para destaque */
+}
+
+.card-footer {
+    display: flex;
+    justify-content: flex-end; /* Posiciona o botão à direita */
+    padding: 10px;
+    position: absolute;
+    bottom: 10px;
+    right: 15px;
+    width: 100%;
+}
+
+.botao {
+    background-color: #FF6200;
+    color: white;
+    padding: 10px 15px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    text-align: center;
+}
+
+.modal-header {
+    border: none !important;
+    background: transparent !important;
+    box-shadow: none !important;
+}
+
+.modal-body {
+    padding: 0;
+    margin: 0;
+    border: none !important;
+    background-color: #181818 !important; /* Ou o fundo que você está usando */
+    box-shadow: none !important;
+}
+
+@media (min-width: 960px) {
+    
+    .campo-busca input {
+        width: 60%;
+        max-width: 90vw;
+        height: 50px;
+        border-radius: 20px;
+        max-width: 50vw;
+    }
+
+    .card {
+        width: 90vw !important;
+        height: 250px;
+        max-width: 900px;
+    }
+
+    .card-title {
+        font-size: 30px;
+    }
+
+    .duracao-servico {
+        font-size: 25px;
+    }
+
+    .nome-valor {
+        font-size: 25px;
+    }
+
+    .botao {
+        width: 20%;
+        font-size: 14px;
+    }
+}
+
+@media (min-width: 1750px) {
+    .campo-busca input {
+        max-width: 35vw;
+    }
+}
